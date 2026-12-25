@@ -1,0 +1,219 @@
+{
+  "version": 2,
+  "history": [
+    {
+      "version": 1,
+      "instruction": "将这段技术演示视频剪辑成30秒，开头展示实验结果，中间展示操作过程，结尾保留评测数据，添加中文字幕。",
+      "clips": [
+        {
+          "id": "s03",
+          "start": 20.0,
+          "end": 30.0,
+          "at": 0.0,
+          "locked": false
+        },
+        {
+          "id": "s01",
+          "start": 0.0,
+          "end": 10.0,
+          "at": 10.0,
+          "locked": false
+        },
+        {
+          "id": "s05",
+          "start": 40.0,
+          "end": 50.0,
+          "at": 20.0,
+          "locked": false
+        }
+      ],
+      "elapsed": 11.567,
+      "mp4": "v1/export.mp4",
+      "srt": "v1/captions.srt",
+      "timeline": "v1/timeline.json",
+      "cache_hits": 0,
+      "audit": {
+        "duration": 30.021333,
+        "streams": [
+          "h264",
+          "aac"
+        ],
+        "frames": [
+          "9870b07b520858b7e8af7b914204a79fb29efda311b6c75af5775584938daf34",
+          "cbb4e66c42b2657f7c200881f9ab05054f8c019df220c50b4c155c62540d51b1",
+          "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+        ],
+        "decoded": true,
+        "decoded_frames": 750,
+        "subtitle_count": 8,
+        "subtitles_in_bounds": true,
+        "subtitles_match_source": false,
+        "subtitle_times_match_asr": true,
+        "reviewed_cues": 6,
+        "duration_error": 0.021,
+        "render_seconds": 1.624,
+        "sha256": "06cbc05b2e595476206536f70932afb46ba6331a0733ba3e3f0653da56bffbdf"
+      },
+      "review": {
+        "sha256": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+        "origin": "对照本机录屏与 tools/capture_demo.cjs 的中文讲解稿整理。仅在选段完成后校对成片字幕，未改原始识别或时间戳。",
+        "replace": {
+          "服务脱铺": "服务拓扑",
+          "脱铺": "拓扑",
+          "达对15力": "答对15例",
+          "回到13力": "回到13例",
+          "沿著": "沿着",
+          "词源": "词元",
+          "验证级": "验证集",
+          "程序爆错": "程序报错",
+          ",": "，"
+        }
+      }
+    },
+    {
+      "version": 2,
+      "instruction": "锁定开头和结尾，把中间部分替换成程序报错分析，保持总时长不变。",
+      "clips": [
+        {
+          "id": "s03",
+          "start": 20.0,
+          "end": 30.0,
+          "at": 0.0,
+          "locked": true
+        },
+        {
+          "id": "s06",
+          "start": 50.0,
+          "end": 60.0,
+          "at": 10.0,
+          "locked": false
+        },
+        {
+          "id": "s05",
+          "start": 40.0,
+          "end": 50.0,
+          "at": 20.0,
+          "locked": true
+        }
+      ],
+      "elapsed": 8.091,
+      "mp4": "v2/export.mp4",
+      "srt": "v2/captions.srt",
+      "timeline": "v2/timeline.json",
+      "cache_hits": 2,
+      "audit": {
+        "duration": 30.021333,
+        "streams": [
+          "h264",
+          "aac"
+        ],
+        "frames": [
+          "9870b07b520858b7e8af7b914204a79fb29efda311b6c75af5775584938daf34",
+          "d0ea0086a5cc86deef71b75bfaecd257af99088a8070d26c6911550dd60a81cd",
+          "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+        ],
+        "decoded": true,
+        "decoded_frames": 750,
+        "subtitle_count": 9,
+        "subtitles_in_bounds": true,
+        "subtitles_match_source": false,
+        "subtitle_times_match_asr": true,
+        "reviewed_cues": 6,
+        "duration_error": 0.021,
+        "render_seconds": 0.592,
+        "sha256": "f8875fb8269ba6b3a8a455adc498a23ede019f550495e9ab83da651fb556df19",
+        "locked_frames": 500,
+        "lock_violations": 0,
+        "changed_frames": 250,
+        "locked_recipes_equal": true,
+        "undo_matches_parent": true
+      },
+      "review": {
+        "sha256": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+        "origin": "对照本机录屏与 tools/capture_demo.cjs 的中文讲解稿整理。仅在选段完成后校对成片字幕，未改原始识别或时间戳。",
+        "replace": {
+          "服务脱铺": "服务拓扑",
+          "脱铺": "拓扑",
+          "达对15力": "答对15例",
+          "回到13力": "回到13例",
+          "沿著": "沿着",
+          "词源": "词元",
+          "验证级": "验证集",
+          "程序爆错": "程序报错",
+          ",": "，"
+        }
+      },
+      "diff": {
+        "locked": [
+          0,
+          2
+        ],
+        "index": 1,
+        "before": {
+          "id": "s01",
+          "start": 0.0,
+          "end": 10.0,
+          "at": 10.0,
+          "locked": false
+        },
+        "after": {
+          "id": "s06",
+          "start": 50.0,
+          "end": 60.0,
+          "at": 10.0,
+          "locked": false
+        },
+        "duration_delta": 0
+      }
+    }
+  ],
+  "diff": {
+    "locked": [
+      0,
+      2
+    ],
+    "index": 1,
+    "before": {
+      "id": "s01",
+      "start": 0.0,
+      "end": 10.0,
+      "at": 10.0,
+      "locked": false
+    },
+    "after": {
+      "id": "s06",
+      "start": 50.0,
+      "end": 60.0,
+      "at": 10.0,
+      "locked": false
+    },
+    "duration_delta": 0
+  },
+  "audit": {
+    "duration": 30.021333,
+    "streams": [
+      "h264",
+      "aac"
+    ],
+    "frames": [
+      "9870b07b520858b7e8af7b914204a79fb29efda311b6c75af5775584938daf34",
+      "d0ea0086a5cc86deef71b75bfaecd257af99088a8070d26c6911550dd60a81cd",
+      "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+    ],
+    "decoded": true,
+    "decoded_frames": 750,
+    "subtitle_count": 9,
+    "subtitles_in_bounds": true,
+    "subtitles_match_source": false,
+    "subtitle_times_match_asr": true,
+    "reviewed_cues": 6,
+    "duration_error": 0.021,
+    "render_seconds": 0.592,
+    "sha256": "f8875fb8269ba6b3a8a455adc498a23ede019f550495e9ab83da651fb556df19",
+    "locked_frames": 500,
+    "lock_violations": 0,
+    "changed_frames": 250,
+    "locked_recipes_equal": true,
+    "undo_matches_parent": true
+  }
+}

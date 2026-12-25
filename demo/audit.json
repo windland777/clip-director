@@ -1,0 +1,27 @@
+{
+  "duration": 30.021333,
+  "streams": [
+    "h264",
+    "aac"
+  ],
+  "frames": [
+    "9870b07b520858b7e8af7b914204a79fb29efda311b6c75af5775584938daf34",
+    "d0ea0086a5cc86deef71b75bfaecd257af99088a8070d26c6911550dd60a81cd",
+    "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+  ],
+  "decoded": true,
+  "decoded_frames": 750,
+  "subtitle_count": 9,
+  "subtitles_in_bounds": true,
+  "subtitles_match_source": false,
+  "subtitle_times_match_asr": true,
+  "reviewed_cues": 6,
+  "duration_error": 0.021,
+  "render_seconds": 0.592,
+  "sha256": "f8875fb8269ba6b3a8a455adc498a23ede019f550495e9ab83da651fb556df19",
+  "locked_frames": 500,
+  "lock_violations": 0,
+  "changed_frames": 250,
+  "locked_recipes_equal": true,
+  "undo_matches_parent": true
+}

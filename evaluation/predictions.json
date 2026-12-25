@@ -1,0 +1,1670 @@
+{
+  "requests_sha256": "c7de372102d99f32b0e8975bceb3077df126049d4b041f907a18fba65fe0d316",
+  "chains": [
+    {
+      "name": "tracewise",
+      "kind": "browser",
+      "source_sha256": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "index_sha256": "629687f0f2f7866af3bac67e69dd31bea8549ecd58b6eedfe6da1f505cad0e35",
+      "mode": "fixed",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "三阶段实验结果对照",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": null
+            },
+            {
+              "slot": 1,
+              "query": "点击服务依赖拓扑的操作过程",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": null
+            },
+            {
+              "slot": 2,
+              "query": "验证集策略评测数据",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": null
+            }
+          ],
+          "render_s": 2.042,
+          "elapsed_s": 2.045,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -454,
+            -72,
+            -493,
+            -90,
+            -461,
+            -243
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "6b0761aeefcf65ded01556aff78e3d6106ea1e34b51dd56255932c19b0e77608"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "商品接口的程序报错分析",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": null
+            }
+          ],
+          "render_s": 0.626,
+          "elapsed_s": 0.627,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -454,
+            -72,
+            -477,
+            -138,
+            -461,
+            -243
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "788e2acc04cb066d9dfab680551abb77281d3bb3007caa580fad6a55305ebabf"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "查看第三轮上下文压缩前后",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": null
+            }
+          ],
+          "render_s": 0.768,
+          "elapsed_s": 0.768,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -454,
+            -72,
+            -469,
+            -51,
+            -461,
+            -243
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "90244c181a33afaf2a74f1aebd9198b5ec049c95fe7b0763667ace55d1f52302"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "模型训练与多轮采样",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": null
+            }
+          ],
+          "render_s": 0.962,
+          "elapsed_s": 0.962,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -454,
+            -72,
+            -473,
+            -103,
+            -461,
+            -243
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "b43568097bada9ebca3df09c424176e5cc83fc347a92784d68cd1ca765da7861"
+        }
+      ]
+    },
+    {
+      "name": "tracewise",
+      "kind": "browser",
+      "source_sha256": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "index_sha256": "629687f0f2f7866af3bac67e69dd31bea8549ecd58b6eedfe6da1f505cad0e35",
+      "mode": "asr",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "三阶段实验结果对照",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": 0.375
+            },
+            {
+              "slot": 1,
+              "query": "点击服务依赖拓扑的操作过程",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": 0.5833
+            },
+            {
+              "slot": 2,
+              "query": "验证集策略评测数据",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": 0.625
+            }
+          ],
+          "render_s": 4.687,
+          "elapsed_s": 4.688,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -469,
+            -51,
+            -454,
+            -72,
+            -473,
+            -103
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "21d1db122541889dda06d3a731b80106bdb4dc2cf8924d21ec5ae12b15670357"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "商品接口的程序报错分析",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": 0.6
+            }
+          ],
+          "render_s": 1.065,
+          "elapsed_s": 1.065,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -469,
+            -51,
+            -461,
+            -243,
+            -473,
+            -103
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "43ca4ce651272ffb98e3897f56bb24f4f6b03b68191f1e63db74d63171205747"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "查看第三轮上下文压缩前后",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": 0.5455
+            }
+          ],
+          "render_s": 1.332,
+          "elapsed_s": 1.332,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -469,
+            -51,
+            -477,
+            -138,
+            -473,
+            -103
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "53d705a7b832c1a33482d46532c09fdcaeee7bed09644949bc30d47488aadcac"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "模型训练与多轮采样",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": 0.5
+            }
+          ],
+          "render_s": 1.41,
+          "elapsed_s": 1.411,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -469,
+            -51,
+            -493,
+            -90,
+            -473,
+            -103
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "10152cda3d9f1ece95010f63b0eeb78738982079ca2b9e516589a396562b3174"
+        }
+      ]
+    },
+    {
+      "name": "tracewise",
+      "kind": "browser",
+      "source_sha256": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "index_sha256": "629687f0f2f7866af3bac67e69dd31bea8549ecd58b6eedfe6da1f505cad0e35",
+      "mode": "fusion",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "三阶段实验结果对照",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": 0.825
+            },
+            {
+              "slot": 1,
+              "query": "点击服务依赖拓扑的操作过程",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": 0.5833
+            },
+            {
+              "slot": 2,
+              "query": "验证集策略评测数据",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": 0.825
+            }
+          ],
+          "render_s": 2.564,
+          "elapsed_s": 2.565,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -469,
+            -51,
+            -454,
+            -72,
+            -473,
+            -103
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "21d1db122541889dda06d3a731b80106bdb4dc2cf8924d21ec5ae12b15670357"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "商品接口的程序报错分析",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": 0.92
+            }
+          ],
+          "render_s": 1.069,
+          "elapsed_s": 1.07,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -469,
+            -51,
+            -461,
+            -243,
+            -473,
+            -103
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "43ca4ce651272ffb98e3897f56bb24f4f6b03b68191f1e63db74d63171205747"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "查看第三轮上下文压缩前后",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": 0.6
+            }
+          ],
+          "render_s": 0.912,
+          "elapsed_s": 0.912,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -469,
+            -51,
+            -477,
+            -138,
+            -473,
+            -103
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "53d705a7b832c1a33482d46532c09fdcaeee7bed09644949bc30d47488aadcac"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "模型训练与多轮采样",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": 0.725
+            }
+          ],
+          "render_s": 1.023,
+          "elapsed_s": 1.024,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -469,
+            -51,
+            -493,
+            -90,
+            -473,
+            -103
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "10152cda3d9f1ece95010f63b0eeb78738982079ca2b9e516589a396562b3174"
+        }
+      ]
+    },
+    {
+      "name": "sciq",
+      "kind": "browser",
+      "source_sha256": "c589500fb7449302cb51b57508ed6db0da985ec594966355b05366dbe87cb0dc",
+      "index_sha256": "0ab872706c0cdacef50a6d3682bac218aeece7ed83a4e84356114125f37b2114",
+      "mode": "fixed",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "科学问答实验结果",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": null
+            },
+            {
+              "slot": 1,
+              "query": "切换文档池操作演示",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": null
+            },
+            {
+              "slot": 2,
+              "query": "比较跨池评测的答对题数",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": null
+            }
+          ],
+          "render_s": 1.92,
+          "elapsed_s": 1.92,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -470,
+            -48,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "870a0bb2444474f434cd9ae7c1e6872b7aacf90bf6975462060489b9f9e2ab7f"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "错误分析和检索未命中",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": null
+            }
+          ],
+          "render_s": 0.677,
+          "elapsed_s": 0.677,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -491,
+            -51,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "61708c557eb99ab55ae4ae2b9b83fefed2d1994183488bcedeb7c9f6fc86909a"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "训练前后检索次数变化",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": null
+            }
+          ],
+          "render_s": 0.763,
+          "elapsed_s": 0.763,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -474,
+            -90,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "5c6d11d599df447ad4b53947ae769790fb6c404f4824f5b32399b274510604c2"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "滑块调整检索预算",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": null
+            }
+          ],
+          "render_s": 0.854,
+          "elapsed_s": 0.854,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -436,
+            -109,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "d562e769d0874d4f6df850eac976463b5128b1ba031315f6b47eff8e50a37783"
+        }
+      ]
+    },
+    {
+      "name": "sciq",
+      "kind": "browser",
+      "source_sha256": "c589500fb7449302cb51b57508ed6db0da985ec594966355b05366dbe87cb0dc",
+      "index_sha256": "0ab872706c0cdacef50a6d3682bac218aeece7ed83a4e84356114125f37b2114",
+      "mode": "asr",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "科学问答实验结果",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": 0.8571
+            },
+            {
+              "slot": 1,
+              "query": "切换文档池操作演示",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": 0.75
+            },
+            {
+              "slot": 2,
+              "query": "比较跨池评测的答对题数",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": 0.3
+            }
+          ],
+          "render_s": 2.025,
+          "elapsed_s": 2.025,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -491,
+            -51,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "61708c557eb99ab55ae4ae2b9b83fefed2d1994183488bcedeb7c9f6fc86909a"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "错误分析和检索未命中",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": 0.4444
+            }
+          ],
+          "render_s": 0.8,
+          "elapsed_s": 0.8,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -470,
+            -48,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "870a0bb2444474f434cd9ae7c1e6872b7aacf90bf6975462060489b9f9e2ab7f"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "训练前后检索次数变化",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": 0.6667
+            }
+          ],
+          "render_s": 0.832,
+          "elapsed_s": 0.832,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -474,
+            -90,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "5c6d11d599df447ad4b53947ae769790fb6c404f4824f5b32399b274510604c2"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "滑块调整检索预算",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": 0.7143
+            }
+          ],
+          "render_s": 0.935,
+          "elapsed_s": 0.936,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -436,
+            -109,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "d562e769d0874d4f6df850eac976463b5128b1ba031315f6b47eff8e50a37783"
+        }
+      ]
+    },
+    {
+      "name": "sciq",
+      "kind": "browser",
+      "source_sha256": "c589500fb7449302cb51b57508ed6db0da985ec594966355b05366dbe87cb0dc",
+      "index_sha256": "0ab872706c0cdacef50a6d3682bac218aeece7ed83a4e84356114125f37b2114",
+      "mode": "fusion",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "科学问答实验结果",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": 1.0286
+            },
+            {
+              "slot": 1,
+              "query": "切换文档池操作演示",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": 0.85
+            },
+            {
+              "slot": 2,
+              "query": "比较跨池评测的答对题数",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": 0.66
+            }
+          ],
+          "render_s": 3.685,
+          "elapsed_s": 3.686,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -491,
+            -51,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "61708c557eb99ab55ae4ae2b9b83fefed2d1994183488bcedeb7c9f6fc86909a"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "错误分析和检索未命中",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": 0.8667
+            }
+          ],
+          "render_s": 1.305,
+          "elapsed_s": 1.305,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -470,
+            -48,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "870a0bb2444474f434cd9ae7c1e6872b7aacf90bf6975462060489b9f9e2ab7f"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "训练前后检索次数变化",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": 0.8
+            }
+          ],
+          "render_s": 1.251,
+          "elapsed_s": 1.252,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -474,
+            -90,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "5c6d11d599df447ad4b53947ae769790fb6c404f4824f5b32399b274510604c2"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "滑块调整检索预算",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": 0.7714
+            }
+          ],
+          "render_s": 1.152,
+          "elapsed_s": 1.152,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -436,
+            -88,
+            -436,
+            -109,
+            -470,
+            -119
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "d562e769d0874d4f6df850eac976463b5128b1ba031315f6b47eff8e50a37783"
+        }
+      ]
+    },
+    {
+      "name": "build",
+      "kind": "synthetic",
+      "source_sha256": "b7261f70ec145b542af4777fee6fb350bbe69634f5c7b4aa43d9419ffbc6bc8e",
+      "index_sha256": "540bee0c26136af76c7c9fcdaaad6006026a561e84065c1fbae1348dc4c33d01",
+      "mode": "fixed",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "展示单元测试通过结果",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": null
+            },
+            {
+              "slot": 1,
+              "query": "执行构建流水线操作",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": null
+            },
+            {
+              "slot": 2,
+              "query": "压力测试的延迟和吞吐量",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": null
+            }
+          ],
+          "render_s": 2.038,
+          "elapsed_s": 2.039,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -454,
+            -52,
+            -470,
+            -64,
+            -477,
+            -55
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "dc5597a398762cca74ea7f6f44a4d9309cb8ee0add81f8345b9ec8655753e5f3"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "下载依赖时的超时报错",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": null
+            }
+          ],
+          "render_s": 0.634,
+          "elapsed_s": 0.634,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -454,
+            -52,
+            -494,
+            -7,
+            -477,
+            -55
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "a153fc244b0fade884f68a7b4906c8eb90051971cca933409ef7b37f2168dbd3"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "回滚到稳定版本",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": null
+            }
+          ],
+          "render_s": 0.694,
+          "elapsed_s": 0.694,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -454,
+            -52,
+            -488,
+            -106,
+            -477,
+            -55
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "d12472b511c343dc65d36317ca30068012f16d85335dc661f27b118377a160e1"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "依赖缓存复用和加速",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": null
+            }
+          ],
+          "render_s": 0.771,
+          "elapsed_s": 0.771,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -454,
+            -52,
+            -484,
+            -61,
+            -477,
+            -55
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "42cc2ba9120e704f0249530915622b7e63b9ff91cdf52e209adebf8570bbade2"
+        }
+      ]
+    },
+    {
+      "name": "build",
+      "kind": "synthetic",
+      "source_sha256": "b7261f70ec145b542af4777fee6fb350bbe69634f5c7b4aa43d9419ffbc6bc8e",
+      "index_sha256": "540bee0c26136af76c7c9fcdaaad6006026a561e84065c1fbae1348dc4c33d01",
+      "mode": "asr",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "展示单元测试通过结果",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": 0.7778
+            },
+            {
+              "slot": 1,
+              "query": "执行构建流水线操作",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": 0.5
+            },
+            {
+              "slot": 2,
+              "query": "压力测试的延迟和吞吐量",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": 0.7
+            }
+          ],
+          "render_s": 1.681,
+          "elapsed_s": 1.681,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -484,
+            -61,
+            -470,
+            -64,
+            -488,
+            -106
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "89566afe05ebf056249a3adbd9529138776d3ed152b5642cfe79262e97e6b070"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "下载依赖时的超时报错",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": 0.5556
+            }
+          ],
+          "render_s": 0.629,
+          "elapsed_s": 0.629,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -484,
+            -61,
+            -454,
+            -52,
+            -488,
+            -106
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "7681cbae4431d4e4b5a26dfb07c69d5d5e81829d0cf8e746769366a69fae1ac2"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "回滚到稳定版本",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": 0.3333
+            }
+          ],
+          "render_s": 0.624,
+          "elapsed_s": 0.624,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -484,
+            -61,
+            -494,
+            -7,
+            -488,
+            -106
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "3899068cdc8b9bb0526dc6ad9008254378e12b248dddd4153a9df60d15226500"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "依赖缓存复用和加速",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": 0.375
+            }
+          ],
+          "render_s": 0.572,
+          "elapsed_s": 0.572,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -484,
+            -61,
+            -477,
+            -55,
+            -488,
+            -106
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "3da857398388ef3a28de59bbc132a623eca4de3f8e08085b88a4af31db273feb"
+        }
+      ]
+    },
+    {
+      "name": "build",
+      "kind": "synthetic",
+      "source_sha256": "b7261f70ec145b542af4777fee6fb350bbe69634f5c7b4aa43d9419ffbc6bc8e",
+      "index_sha256": "540bee0c26136af76c7c9fcdaaad6006026a561e84065c1fbae1348dc4c33d01",
+      "mode": "fusion",
+      "edits": [
+        {
+          "version": 1,
+          "picks": [
+            {
+              "slot": 0,
+              "query": "展示单元测试通过结果",
+              "raw": [
+                40,
+                50
+              ],
+              "selected": [
+                40,
+                50
+              ],
+              "id": "s05",
+              "score": 1.0444
+            },
+            {
+              "slot": 1,
+              "query": "执行构建流水线操作",
+              "raw": [
+                30,
+                40
+              ],
+              "selected": [
+                30,
+                40
+              ],
+              "id": "s04",
+              "score": 0.675
+            },
+            {
+              "slot": 2,
+              "query": "压力测试的延迟和吞吐量",
+              "raw": [
+                20,
+                30
+              ],
+              "selected": [
+                20,
+                30
+              ],
+              "id": "s03",
+              "score": 0.76
+            }
+          ],
+          "render_s": 1.707,
+          "elapsed_s": 1.708,
+          "cache_hits": 0,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v1/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -484,
+            -61,
+            -470,
+            -64,
+            -488,
+            -106
+          ],
+          "lock_violations": 0,
+          "locked_frames": 0,
+          "sha256": "89566afe05ebf056249a3adbd9529138776d3ed152b5642cfe79262e97e6b070"
+        },
+        {
+          "version": 2,
+          "picks": [
+            {
+              "slot": 3,
+              "query": "下载依赖时的超时报错",
+              "raw": [
+                0,
+                10
+              ],
+              "selected": [
+                0,
+                10
+              ],
+              "id": "s01",
+              "score": 0.7111
+            }
+          ],
+          "render_s": 0.694,
+          "elapsed_s": 0.694,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v2/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -484,
+            -61,
+            -454,
+            -52,
+            -488,
+            -106
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "7681cbae4431d4e4b5a26dfb07c69d5d5e81829d0cf8e746769366a69fae1ac2"
+        },
+        {
+          "version": 3,
+          "picks": [
+            {
+              "slot": 4,
+              "query": "回滚到稳定版本",
+              "raw": [
+                10,
+                20
+              ],
+              "selected": [
+                10,
+                20
+              ],
+              "id": "s02",
+              "score": 0.5667
+            }
+          ],
+          "render_s": 0.629,
+          "elapsed_s": 0.629,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v3/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -484,
+            -61,
+            -494,
+            -7,
+            -488,
+            -106
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "3899068cdc8b9bb0526dc6ad9008254378e12b248dddd4153a9df60d15226500"
+        },
+        {
+          "version": 4,
+          "picks": [
+            {
+              "slot": 5,
+              "query": "依赖缓存复用和加速",
+              "raw": [
+                50,
+                60.0
+              ],
+              "selected": [
+                50,
+                60.0
+              ],
+              "id": "s06",
+              "score": 0.575
+            }
+          ],
+          "render_s": 0.772,
+          "elapsed_s": 0.772,
+          "cache_hits": 2,
+          "decoded": true,
+          "duration_error_s": 0.021,
+          "mp4": "v4/export.mp4",
+          "subtitle_match": true,
+          "boundary_ms": [
+            -484,
+            -61,
+            -477,
+            -55,
+            -488,
+            -106
+          ],
+          "lock_violations": 0,
+          "locked_frames": 500,
+          "sha256": "3da857398388ef3a28de59bbc132a623eca4de3f8e08085b88a4af31db273feb"
+        }
+      ]
+    }
+  ]
+}

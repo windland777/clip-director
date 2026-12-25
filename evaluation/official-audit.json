@@ -1,0 +1,149 @@
+{
+  "source": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+  "audio_hz": 4000,
+  "versions": {
+    "v1": {
+      "sha256": "5e8ce2baea1f2f6f306132f3dd51327de0ff36fb3822d09ec0c75b19d26dd720",
+      "srt_sha256": "000f0069d77808814751ac9f03fa38648496acdedb2f7e824790d0015cd0262a",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "start_time": "0.021328",
+          "duration": "30.000000",
+          "nb_frames": "750",
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_name": "aac",
+          "start_time": "0.000000",
+          "duration": "30.021333",
+          "nb_frames": "1410"
+        }
+      ],
+      "timeline_voice_check": [
+        {
+          "source_s": [
+            20.0,
+            30.0
+          ],
+          "lag_ms": 21.25,
+          "pcm_correlation": 0.894229
+        },
+        {
+          "source_s": [
+            0.0,
+            10.0
+          ],
+          "lag_ms": 21.5,
+          "pcm_correlation": 0.99949
+        },
+        {
+          "source_s": [
+            40.0,
+            50.0
+          ],
+          "lag_ms": 21.5,
+          "pcm_correlation": 0.886093
+        }
+      ],
+      "frames": 750,
+      "reviewed_cues": 9,
+      "times_match": true,
+      "subtitle_boundary_ms": [
+        -469,
+        -51,
+        -454,
+        -72,
+        -473,
+        -103
+      ]
+    },
+    "v2": {
+      "sha256": "618b4ae7d25eb3dac4c12e8d18f32bde790549c4ad121c09b75aad80fea994f6",
+      "srt_sha256": "d33ee291b1f8d36d36af95af070d7fbba3d50dafa43f1238d24ea79bba190b9a",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "start_time": "0.021328",
+          "duration": "30.000000",
+          "nb_frames": "750",
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_name": "aac",
+          "start_time": "0.000000",
+          "duration": "30.021333",
+          "nb_frames": "1410"
+        }
+      ],
+      "timeline_voice_check": [
+        {
+          "source_s": [
+            20.0,
+            30.0
+          ],
+          "lag_ms": 21.25,
+          "pcm_correlation": 0.894229
+        },
+        {
+          "source_s": [
+            50.0,
+            60.0
+          ],
+          "lag_ms": 21.5,
+          "pcm_correlation": 0.999258
+        },
+        {
+          "source_s": [
+            40.0,
+            50.0
+          ],
+          "lag_ms": 21.5,
+          "pcm_correlation": 0.886093
+        }
+      ],
+      "frames": 750,
+      "reviewed_cues": 9,
+      "times_match": true,
+      "subtitle_boundary_ms": [
+        -469,
+        -51,
+        -461,
+        -243,
+        -473,
+        -103
+      ]
+    }
+  },
+  "changed_video_frames": 250,
+  "only_middle_video_changed": true,
+  "locked_pcm_exact": false,
+  "review_scope": "Independent check of runs/clip-tracewise, distinct from the 36 retrieval ablation exports.",
+  "aac_packet_check": {
+    "packets_per_version": [
+      1410,
+      1410
+    ],
+    "changed": 385,
+    "first_different_pts_s": 10.341333,
+    "last_different_pts_s": 18.768,
+    "changed_locked_packets": 0
+  },
+  "decoded_pcm_note": "Full decoded PCM is not bit-identical across decodes. All locked AAC packets match by SHA-256 and timestamp.",
+  "manual_frame_samples_per_version": [
+    41,
+    105,
+    190,
+    273,
+    330,
+    410,
+    535,
+    598,
+    692
+  ],
+  "verified_cues_per_version": 9
+}

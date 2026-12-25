@@ -1,0 +1,163 @@
+{
+  "undo": [
+    {
+      "caller": "harness",
+      "tool": "undo_edit",
+      "args": {},
+      "result": {
+        "ok": true,
+        "summary": "undo_edit",
+        "value": [
+          {
+            "id": "s03",
+            "start": 20.0,
+            "end": 30.0,
+            "at": 0.0,
+            "locked": false
+          },
+          {
+            "id": "s01",
+            "start": 0.0,
+            "end": 10.0,
+            "at": 10.0,
+            "locked": false
+          },
+          {
+            "id": "s05",
+            "start": 40.0,
+            "end": 50.0,
+            "at": 20.0,
+            "locked": false
+          }
+        ]
+      }
+    }
+  ],
+  "decision": [
+    {
+      "caller": "AgentRunner",
+      "tool": "replace_clip",
+      "args": "{\"middle\":\"s04\"}",
+      "result": {
+        "ok": true,
+        "summary": "replace_clip",
+        "value": [
+          {
+            "id": "s03",
+            "start": 20.0,
+            "end": 30.0,
+            "at": 0.0,
+            "locked": true
+          },
+          {
+            "id": "s04",
+            "start": 30.0,
+            "end": 40.0,
+            "at": 10.0,
+            "locked": false
+          },
+          {
+            "id": "s05",
+            "start": 40.0,
+            "end": 50.0,
+            "at": 20.0,
+            "locked": true
+          }
+        ]
+      }
+    }
+  ],
+  "result": {
+    "version": 2,
+    "instruction": "锁定开头和结尾，把中间替换成模型训练与工具采样，保持总时长不变。",
+    "clips": [
+      {
+        "id": "s03",
+        "start": 20.0,
+        "end": 30.0,
+        "at": 0.0,
+        "locked": true
+      },
+      {
+        "id": "s04",
+        "start": 30.0,
+        "end": 40.0,
+        "at": 10.0,
+        "locked": false
+      },
+      {
+        "id": "s05",
+        "start": 40.0,
+        "end": 50.0,
+        "at": 20.0,
+        "locked": true
+      }
+    ],
+    "elapsed": 9.717,
+    "mp4": "v2-r2/export.mp4",
+    "srt": "v2-r2/captions.srt",
+    "timeline": "v2-r2/timeline.json",
+    "cache_hits": 2,
+    "audit": {
+      "duration": 30.021333,
+      "streams": [
+        "h264",
+        "aac"
+      ],
+      "frames": [
+        "7a5738781fb276f8c38e6065192ebb599b4632c401857490946b1ff2e660a962",
+        "c3a94322d387e1835c6864a6b3544b46fe8ec890209a34e2fce1e0ce783253b8",
+        "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+      ],
+      "decoded": true,
+      "decoded_frames": 750,
+      "subtitle_count": 8,
+      "subtitles_in_bounds": true,
+      "subtitles_match_source": false,
+      "subtitle_times_match_asr": true,
+      "reviewed_cues": 5,
+      "duration_error": 0.021,
+      "render_seconds": 0.613,
+      "sha256": "57a51a4050c55471c5f73605d9aef81e5caff9efbd06f62232292a00a3e12049",
+      "locked_frames": 500,
+      "lock_violations": 0,
+      "changed_frames": 250,
+      "locked_recipes_equal": true,
+      "undo_matches_parent": true
+    },
+    "review": {
+      "sha256": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "origin": "对照本机录屏与 tools/capture_demo.cjs 的中文讲解稿整理。仅在选段完成后校对成片字幕，未改原始识别或时间戳。",
+      "replace": {
+        "服务脱铺": "服务拓扑",
+        "沿著": "沿着",
+        "词源": "词元",
+        "验证级": "验证集",
+        "程序爆错": "程序报错",
+        ",": "，"
+      }
+    },
+    "diff": {
+      "locked": [
+        0,
+        2
+      ],
+      "index": 1,
+      "before": {
+        "id": "s01",
+        "start": 0.0,
+        "end": 10.0,
+        "at": 10.0,
+        "locked": false
+      },
+      "after": {
+        "id": "s04",
+        "start": 30.0,
+        "end": 40.0,
+        "at": 10.0,
+        "locked": false
+      },
+      "duration_delta": 0
+    }
+  }
+}

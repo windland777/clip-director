@@ -1,0 +1,22 @@
+{
+  "locked": [
+    0,
+    2
+  ],
+  "index": 1,
+  "before": {
+    "id": "s01",
+    "start": 0.0,
+    "end": 10.0,
+    "at": 10.0,
+    "locked": false
+  },
+  "after": {
+    "id": "s06",
+    "start": 50.0,
+    "end": 60.0,
+    "at": 10.0,
+    "locked": false
+  },
+  "duration_delta": 0
+}
