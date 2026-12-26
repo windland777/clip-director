@@ -1,0 +1,22 @@
+{
+  "duration": 30.021333,
+  "streams": [
+    "h264",
+    "aac"
+  ],
+  "frames": [
+    "9870b07b520858b7e8af7b914204a79fb29efda311b6c75af5775584938daf34",
+    "cbb4e66c42b2657f7c200881f9ab05054f8c019df220c50b4c155c62540d51b1",
+    "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+  ],
+  "decoded": true,
+  "decoded_frames": 750,
+  "subtitle_count": 8,
+  "subtitles_in_bounds": true,
+  "subtitles_match_source": false,
+  "subtitle_times_match_asr": true,
+  "reviewed_cues": 6,
+  "duration_error": 0.021,
+  "render_seconds": 1.624,
+  "sha256": "06cbc05b2e595476206536f70932afb46ba6331a0733ba3e3f0653da56bffbdf"
+}

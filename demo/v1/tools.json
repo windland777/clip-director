@@ -1,0 +1,255 @@
+[
+  {
+    "caller": "harness",
+    "tool": "inspect_media",
+    "args": {},
+    "result": {
+      "ok": true,
+      "summary": "inspect_media",
+      "value": {
+        "width": 1280,
+        "height": 720,
+        "duration": 60.0,
+        "fps": 25.0,
+        "has_audio": true
+      }
+    }
+  },
+  {
+    "caller": "harness",
+    "tool": "find_segments",
+    "args": {
+      "query": "将这段技术演示视频剪辑成30秒，开头展示实验结果，中间展示操作过程，结尾保留评测数据，添加中文字幕。"
+    },
+    "result": {
+      "ok": true,
+      "summary": "find_segments",
+      "value": [
+        {
+          "id": "s03",
+          "speech": "这是实验结果展示基础模型达对15力,监督微调后下降,强化学习后回到13力。",
+          "screen": "实验结果展示·三阶段对照，当前页面显示Agentic RL多轮工具学习的SFT阶段结果，包括验证集首位命中、工具调用总用量和平均奖励等数据。"
+        },
+        {
+          "id": "s05",
+          "speech": "这是验证级的评测数据。四种策略各用了48次工具,比较命中情况和输入开销。",
+          "screen": "策略评测，评估策略消融，显示四组数据，包括原始上下文、预管理、预管理-原始轨迹、预管理-Skill的评估结果。"
+        },
+        {
+          "id": "s01",
+          "speech": "先看操作过程,切换左侧告警,点击服务脱铺,沿著依赖关系检查调用链。",
+          "screen": "TraceWise诊断工作台，正在处理redis磁盘I/O异常，显示2次调用，累计输入Token 1,259，单轮输入峰值567/640，100%的验证通过。"
+        },
+        {
+          "id": "s04",
+          "speech": "再看模型训练每条轨迹记录了工具交互,采样132条,完成22次参数更新。",
+          "screen": "TraceWise 模型训练·多轮工具采样页面，显示 GRPO 采样结果，当前正在提交 productcatalogservice 服务。"
+        },
+        {
+          "id": "s02",
+          "speech": "这里是上下文压缩。切换到第三轮,实际输入缩短到567个词源。",
+          "screen": "上下文对齐 - 逐轮对照，当前显示第3轮，旧格式按历史取6条，压缩后显示任务为识别故障服务。"
+        },
+        {
+          "id": "s06",
+          "speech": "最后看程序爆错分析,商品接口返回500错误。撤销故障以后,状态码恢复到了200。",
+          "screen": "程序报错分析·商品接口，显示商品接口HTTP状态码200、故障500、恢复200，广告服务CPU等效核心数0.006、故障3.946、恢复0.004。"
+        }
+      ]
+    }
+  },
+  {
+    "caller": "harness",
+    "tool": "role_evidence",
+    "result": {
+      "opening": {
+        "query": "展示实验结果",
+        "options": [
+          {
+            "id": "s03",
+            "matches": [
+              "实验",
+              "展示",
+              "结果",
+              "验结"
+            ]
+          },
+          {
+            "id": "s05",
+            "matches": [
+              "结果"
+            ]
+          },
+          {
+            "id": "s04",
+            "matches": [
+              "结果"
+            ]
+          }
+        ]
+      },
+      "middle": {
+        "query": "展示操作过程",
+        "options": [
+          {
+            "id": "s01",
+            "matches": [
+              "作过",
+              "操作",
+              "过程"
+            ]
+          },
+          {
+            "id": "s03",
+            "matches": [
+              "展示"
+            ]
+          },
+          {
+            "id": "s05",
+            "matches": []
+          }
+        ]
+      },
+      "ending": {
+        "query": "保留评测数据",
+        "options": [
+          {
+            "id": "s05",
+            "matches": [
+              "数据",
+              "测数",
+              "评测"
+            ]
+          },
+          {
+            "id": "s03",
+            "matches": [
+              "数据"
+            ]
+          },
+          {
+            "id": "s01",
+            "matches": []
+          }
+        ]
+      }
+    }
+  },
+  {
+    "caller": "AgentRunner",
+    "tool": "build_timeline",
+    "args": "{\"opening\": \"s03\", \"middle\": \"s01\", \"ending\": \"s05\"}",
+    "result": {
+      "ok": true,
+      "summary": "build_timeline",
+      "value": [
+        {
+          "id": "s03",
+          "start": 20.0,
+          "end": 30.0,
+          "at": 0.0,
+          "locked": false
+        },
+        {
+          "id": "s01",
+          "start": 0.0,
+          "end": 10.0,
+          "at": 10.0,
+          "locked": false
+        },
+        {
+          "id": "s05",
+          "start": 40.0,
+          "end": 50.0,
+          "at": 20.0,
+          "locked": false
+        }
+      ]
+    }
+  },
+  {
+    "caller": "harness",
+    "tool": "validate_timeline",
+    "args": {},
+    "result": {
+      "ok": true,
+      "summary": "validate_timeline",
+      "value": [
+        {
+          "id": "s03",
+          "start": 20.0,
+          "end": 30.0,
+          "at": 0.0,
+          "locked": false
+        },
+        {
+          "id": "s01",
+          "start": 0.0,
+          "end": 10.0,
+          "at": 10.0,
+          "locked": false
+        },
+        {
+          "id": "s05",
+          "start": 40.0,
+          "end": 50.0,
+          "at": 20.0,
+          "locked": false
+        }
+      ]
+    }
+  },
+  {
+    "caller": "harness",
+    "tool": "export_video",
+    "args": {},
+    "result": {
+      "ok": true,
+      "summary": "export_video",
+      "value": {
+        "mp4": "v1/export.mp4",
+        "srt": "v1/captions.srt",
+        "timeline": "v1/timeline.json",
+        "cache_hits": 0,
+        "audit": {
+          "duration": 30.021333,
+          "streams": [
+            "h264",
+            "aac"
+          ],
+          "frames": [
+            "9870b07b520858b7e8af7b914204a79fb29efda311b6c75af5775584938daf34",
+            "cbb4e66c42b2657f7c200881f9ab05054f8c019df220c50b4c155c62540d51b1",
+            "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+          ],
+          "decoded": true,
+          "decoded_frames": 750,
+          "subtitle_count": 8,
+          "subtitles_in_bounds": true,
+          "subtitles_match_source": false,
+          "subtitle_times_match_asr": true,
+          "reviewed_cues": 6,
+          "duration_error": 0.021,
+          "render_seconds": 1.624,
+          "sha256": "06cbc05b2e595476206536f70932afb46ba6331a0733ba3e3f0653da56bffbdf"
+        },
+        "review": {
+          "sha256": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+          "origin": "对照本机录屏与 tools/capture_demo.cjs 的中文讲解稿整理。仅在选段完成后校对成片字幕，未改原始识别或时间戳。",
+          "replace": {
+            "服务脱铺": "服务拓扑",
+            "脱铺": "拓扑",
+            "达对15力": "答对15例",
+            "回到13力": "回到13例",
+            "沿著": "沿着",
+            "词源": "词元",
+            "验证级": "验证集",
+            "程序爆错": "程序报错",
+            ",": "，"
+          }
+        }
+      }
+    }
+  }
+]

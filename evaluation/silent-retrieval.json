@@ -1,0 +1,296 @@
+{
+  "protocol": "retrieval_only_vlm_no_asr_no_render",
+  "requests_sha256": "c7de372102d99f32b0e8975bceb3077df126049d4b041f907a18fba65fe0d316",
+  "targets_sha256": "21e73fccbd60fa04810658b4efe495b89a0350b6b0956bd14c1b6a797685bfbc",
+  "predictions": [
+    {
+      "name": "tracewise",
+      "index_sha256": "629687f0f2f7866af3bac67e69dd31bea8549ecd58b6eedfe6da1f505cad0e35",
+      "kind": "browser",
+      "picks": [
+        {
+          "slot": 0,
+          "query": "三阶段实验结果对照",
+          "raw": [
+            20,
+            30
+          ],
+          "selected": [
+            20,
+            30
+          ],
+          "id": "s03",
+          "score": 0.75
+        },
+        {
+          "slot": 1,
+          "query": "点击服务依赖拓扑的操作过程",
+          "raw": [
+            10,
+            20
+          ],
+          "selected": [
+            10,
+            20
+          ],
+          "id": "s02",
+          "score": 0.0833
+        },
+        {
+          "slot": 2,
+          "query": "验证集策略评测数据",
+          "raw": [
+            40,
+            50
+          ],
+          "selected": [
+            40,
+            50
+          ],
+          "id": "s05",
+          "score": 0.5
+        },
+        {
+          "slot": 3,
+          "query": "商品接口的程序报错分析",
+          "raw": [
+            50,
+            60.0
+          ],
+          "selected": [
+            50,
+            60.0
+          ],
+          "id": "s06",
+          "score": 0.8
+        },
+        {
+          "slot": 4,
+          "query": "查看第三轮上下文压缩前后",
+          "raw": [
+            10,
+            20
+          ],
+          "selected": [
+            10,
+            20
+          ],
+          "id": "s02",
+          "score": 0.2727
+        },
+        {
+          "slot": 5,
+          "query": "模型训练与多轮采样",
+          "raw": [
+            30,
+            40
+          ],
+          "selected": [
+            30,
+            40
+          ],
+          "id": "s04",
+          "score": 0.625
+        }
+      ]
+    },
+    {
+      "name": "sciq",
+      "index_sha256": "0ab872706c0cdacef50a6d3682bac218aeece7ed83a4e84356114125f37b2114",
+      "kind": "browser",
+      "picks": [
+        {
+          "slot": 0,
+          "query": "科学问答实验结果",
+          "raw": [
+            0,
+            10
+          ],
+          "selected": [
+            0,
+            10
+          ],
+          "id": "s01",
+          "score": 0.8571
+        },
+        {
+          "slot": 1,
+          "query": "切换文档池操作演示",
+          "raw": [
+            10,
+            20
+          ],
+          "selected": [
+            10,
+            20
+          ],
+          "id": "s02",
+          "score": 0.5
+        },
+        {
+          "slot": 2,
+          "query": "比较跨池评测的答对题数",
+          "raw": [
+            50,
+            60.0
+          ],
+          "selected": [
+            50,
+            60.0
+          ],
+          "id": "s06",
+          "score": 0.6
+        },
+        {
+          "slot": 3,
+          "query": "错误分析和检索未命中",
+          "raw": [
+            30,
+            40
+          ],
+          "selected": [
+            30,
+            40
+          ],
+          "id": "s04",
+          "score": 0.7778
+        },
+        {
+          "slot": 4,
+          "query": "训练前后检索次数变化",
+          "raw": [
+            20,
+            30
+          ],
+          "selected": [
+            20,
+            30
+          ],
+          "id": "s03",
+          "score": 0.6667
+        },
+        {
+          "slot": 5,
+          "query": "滑块调整检索预算",
+          "raw": [
+            40,
+            50
+          ],
+          "selected": [
+            40,
+            50
+          ],
+          "id": "s05",
+          "score": 0.2857
+        }
+      ]
+    },
+    {
+      "name": "build",
+      "index_sha256": "540bee0c26136af76c7c9fcdaaad6006026a561e84065c1fbae1348dc4c33d01",
+      "kind": "synthetic",
+      "picks": [
+        {
+          "slot": 0,
+          "query": "展示单元测试通过结果",
+          "raw": [
+            40,
+            50
+          ],
+          "selected": [
+            40,
+            50
+          ],
+          "id": "s05",
+          "score": 0.8889
+        },
+        {
+          "slot": 1,
+          "query": "执行构建流水线操作",
+          "raw": [
+            30,
+            40
+          ],
+          "selected": [
+            30,
+            40
+          ],
+          "id": "s04",
+          "score": 0.375
+        },
+        {
+          "slot": 2,
+          "query": "压力测试的延迟和吞吐量",
+          "raw": [
+            20,
+            30
+          ],
+          "selected": [
+            20,
+            30
+          ],
+          "id": "s03",
+          "score": 0.3
+        },
+        {
+          "slot": 3,
+          "query": "下载依赖时的超时报错",
+          "raw": [
+            0,
+            10
+          ],
+          "selected": [
+            0,
+            10
+          ],
+          "id": "s01",
+          "score": 0.3333
+        },
+        {
+          "slot": 4,
+          "query": "回滚到稳定版本",
+          "raw": [
+            10,
+            20
+          ],
+          "selected": [
+            10,
+            20
+          ],
+          "id": "s02",
+          "score": 0.5
+        },
+        {
+          "slot": 5,
+          "query": "依赖缓存复用和加速",
+          "raw": [
+            50,
+            60.0
+          ],
+          "selected": [
+            50,
+            60.0
+          ],
+          "id": "s06",
+          "score": 0.5
+        }
+      ]
+    }
+  ],
+  "groups": {
+    "browser": {
+      "targets": 12,
+      "raw_hits": 11,
+      "selected_hits": 11,
+      "requests": 8,
+      "satisfied": 7
+    },
+    "synthetic": {
+      "targets": 6,
+      "raw_hits": 6,
+      "selected_hits": 6,
+      "requests": 4,
+      "satisfied": 4
+    }
+  }
+}

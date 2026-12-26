@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "parent": 1,
+  "clips": [
+    {
+      "id": "clip-0",
+      "source": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "start": 20000,
+      "end": 30000,
+      "position": 0,
+      "locked": true,
+      "subtitle": "这是实验结果展示基础模型达对15力,监督微调后下降,强化学习后回到13力。",
+      "reason": "模型选段 s03"
+    },
+    {
+      "id": "clip-1",
+      "source": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "start": 50000,
+      "end": 60000,
+      "position": 10000,
+      "locked": false,
+      "subtitle": "最后看程序爆错分析,商品接口返回500错误。撤销故障以后,状态码恢复到了200。",
+      "reason": "按编辑请求替换为最后看程序爆错分析,商品接口返回500错误。撤销故障以后,状态码恢复到了200。"
+    },
+    {
+      "id": "clip-2",
+      "source": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "start": 40000,
+      "end": 50000,
+      "position": 20000,
+      "locked": true,
+      "subtitle": "这是验证级的评测数据。四种策略各用了48次工具,比较命中情况和输入开销。",
+      "reason": "模型选段 s05"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "source_sha256": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+  "initial_proposal": {
+    "folder": "runs/clip-tracewise-ungrounded",
+    "index_sha256": "629687f0f2f7866af3bac67e69dd31bea8549ecd58b6eedfe6da1f505cad0e35",
+    "turns": [
+      {
+        "instruction": "将这段技术演示视频剪辑成30秒，开头展示实验结果，中间展示操作过程，结尾保留评测数据，添加中文字幕。",
+        "decision": [
+          {
+            "caller": "AgentRunner",
+            "tool": "build_timeline",
+            "args": "{\"opening\":\"s03\",\"middle\":\"s01\",\"ending\":\"s06\"}",
+            "result": {
+              "ok": true,
+              "summary": "build_timeline",
+              "value": [
+                {
+                  "id": "s03",
+                  "start": 20.0,
+                  "end": 30.0,
+                  "at": 0.0,
+                  "locked": false
+                },
+                {
+                  "id": "s01",
+                  "start": 0.0,
+                  "end": 10.0,
+                  "at": 10.0,
+                  "locked": false
+                },
+                {
+                  "id": "s06",
+                  "start": 50.0,
+                  "end": 60.0,
+                  "at": 20.0,
+                  "locked": false
+                }
+              ]
+            }
+          }
+        ],
+        "video": "v1/export.mp4",
+        "clips": [
+          {
+            "id": "s03",
+            "start": 20.0,
+            "end": 30.0,
+            "at": 0.0,
+            "locked": false
+          },
+          {
+            "id": "s01",
+            "start": 0.0,
+            "end": 10.0,
+            "at": 10.0,
+            "locked": false
+          },
+          {
+            "id": "s06",
+            "start": 50.0,
+            "end": 60.0,
+            "at": 20.0,
+            "locked": false
+          }
+        ],
+        "cache_hits": 0,
+        "elapsed": 20.52,
+        "audit": {
+          "duration": 30.021333,
+          "streams": [
+            "h264",
+            "aac"
+          ],
+          "frames": [
+            "72ed5de430331b442f81954500c6eece1da39b7f85ce7b20f2710682490794d1",
+            "061174821cf2c9280e35a5fdb77a520782980cacc5c190d793961c09943c7e7f",
+            "3a0eaa814606b81e54a70be0f610c50424e278bc4349d9576c61794bd6a45193"
+          ],
+          "decoded": true,
+          "decoded_frames": 750,
+          "subtitle_count": 9,
+          "subtitles_in_bounds": true,
+          "subtitles_match_source": true,
+          "duration_error": 0.021,
+          "render_seconds": 2.669,
+          "sha256": "fa5b63cff1ac931ff4f134e1444c6b1b4aecd8bed2cdeccaf1dbdb615f31bd57"
+        },
+        "audio_offsets_ms": [
+          -469,
+          -51,
+          -454,
+          -72,
+          -461,
+          -243
+        ]
+      },
+      {
+        "instruction": "锁定开头和结尾，把中间部分替换成程序报错分析，保持总时长不变。",
+        "decision": [
+          {
+            "caller": "AgentRunner",
+            "tool": "replace_clip",
+            "args": "{\"middle\":\"s02\"}",
+            "result": {
+              "ok": true,
+              "summary": "replace_clip",
+              "value": [
+                {
+                  "id": "s03",
+                  "start": 20.0,
+                  "end": 30.0,
+                  "at": 0.0,
+                  "locked": true
+                },
+                {
+                  "id": "s02",
+                  "start": 10.0,
+                  "end": 20.0,
+                  "at": 10.0,
+                  "locked": false
+                },
+                {
+                  "id": "s06",
+                  "start": 50.0,
+                  "end": 60.0,
+                  "at": 20.0,
+                  "locked": true
+                }
+              ]
+            }
+          }
+        ],
+        "video": "v2/export.mp4",
+        "clips": [
+          {
+            "id": "s03",
+            "start": 20.0,
+            "end": 30.0,
+            "at": 0.0,
+            "locked": true
+          },
+          {
+            "id": "s02",
+            "start": 10.0,
+            "end": 20.0,
+            "at": 10.0,
+            "locked": false
+          },
+          {
+            "id": "s06",
+            "start": 50.0,
+            "end": 60.0,
+            "at": 20.0,
+            "locked": true
+          }
+        ],
+        "cache_hits": 2,
+        "elapsed": 27.051,
+        "audit": {
+          "duration": 30.021333,
+          "streams": [
+            "h264",
+            "aac"
+          ],
+          "frames": [
+            "72ed5de430331b442f81954500c6eece1da39b7f85ce7b20f2710682490794d1",
+            "e68c17feb184459da9b04fba70f4784e5b7e273f2c5aa023a1788afdc07507ac",
+            "3a0eaa814606b81e54a70be0f610c50424e278bc4349d9576c61794bd6a45193"
+          ],
+          "decoded": true,
+          "decoded_frames": 750,
+          "subtitle_count": 8,
+          "subtitles_in_bounds": true,
+          "subtitles_match_source": true,
+          "duration_error": 0.021,
+          "render_seconds": 0.961,
+          "sha256": "ff61dd86e14c28395ca1053dddc56f2fb928a8caa807a08f25f4c3a51fea5c82",
+          "locked_frames": 500,
+          "lock_violations": 0,
+          "changed_frames": 250,
+          "locked_recipes_equal": true,
+          "undo_matches_parent": true
+        },
+        "audio_offsets_ms": [
+          -469,
+          -51,
+          -477,
+          -138,
+          -461,
+          -243
+        ]
+      }
+    ]
+  },
+  "with_role_evidence": {
+    "folder": "runs/clip-tracewise",
+    "index_sha256": "629687f0f2f7866af3bac67e69dd31bea8549ecd58b6eedfe6da1f505cad0e35",
+    "turns": [
+      {
+        "instruction": "将这段技术演示视频剪辑成30秒，开头展示实验结果，中间展示操作过程，结尾保留评测数据，添加中文字幕。",
+        "decision": [
+          {
+            "caller": "AgentRunner",
+            "tool": "build_timeline",
+            "args": "{\"opening\":\"s03\",\"middle\":\"s01\",\"ending\":\"s05\"}",
+            "result": {
+              "ok": true,
+              "summary": "build_timeline",
+              "value": [
+                {
+                  "id": "s03",
+                  "start": 20.0,
+                  "end": 30.0,
+                  "at": 0.0,
+                  "locked": false
+                },
+                {
+                  "id": "s01",
+                  "start": 0.0,
+                  "end": 10.0,
+                  "at": 10.0,
+                  "locked": false
+                },
+                {
+                  "id": "s05",
+                  "start": 40.0,
+                  "end": 50.0,
+                  "at": 20.0,
+                  "locked": false
+                }
+              ]
+            }
+          }
+        ],
+        "video": "v1/export.mp4",
+        "clips": [
+          {
+            "id": "s03",
+            "start": 20.0,
+            "end": 30.0,
+            "at": 0.0,
+            "locked": false
+          },
+          {
+            "id": "s01",
+            "start": 0.0,
+            "end": 10.0,
+            "at": 10.0,
+            "locked": false
+          },
+          {
+            "id": "s05",
+            "start": 40.0,
+            "end": 50.0,
+            "at": 20.0,
+            "locked": false
+          }
+        ],
+        "cache_hits": 0,
+        "elapsed": 12.712,
+        "audit": {
+          "duration": 30.021333,
+          "streams": [
+            "h264",
+            "aac"
+          ],
+          "frames": [
+            "7a5738781fb276f8c38e6065192ebb599b4632c401857490946b1ff2e660a962",
+            "4426656997a12a73a74cb41fb1a991c76d210baf757f1725c51e2f23c2f988e8",
+            "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+          ],
+          "decoded": true,
+          "decoded_frames": 750,
+          "subtitle_count": 9,
+          "subtitles_in_bounds": true,
+          "subtitles_match_source": false,
+          "subtitle_times_match_asr": true,
+          "reviewed_cues": 4,
+          "duration_error": 0.021,
+          "render_seconds": 1.629,
+          "sha256": "5e8ce2baea1f2f6f306132f3dd51327de0ff36fb3822d09ec0c75b19d26dd720"
+        },
+        "audio_offsets_ms": [
+          -469,
+          -51,
+          -454,
+          -72,
+          -473,
+          -103
+        ]
+      },
+      {
+        "instruction": "锁定开头和结尾，把中间部分替换成程序报错分析，保持总时长不变。",
+        "decision": [
+          {
+            "caller": "AgentRunner",
+            "tool": "replace_clip",
+            "args": "{\"middle\":\"s06\"}",
+            "result": {
+              "ok": true,
+              "summary": "replace_clip",
+              "value": [
+                {
+                  "id": "s03",
+                  "start": 20.0,
+                  "end": 30.0,
+                  "at": 0.0,
+                  "locked": true
+                },
+                {
+                  "id": "s06",
+                  "start": 50.0,
+                  "end": 60.0,
+                  "at": 10.0,
+                  "locked": false
+                },
+                {
+                  "id": "s05",
+                  "start": 40.0,
+                  "end": 50.0,
+                  "at": 20.0,
+                  "locked": true
+                }
+              ]
+            }
+          }
+        ],
+        "video": "v2/export.mp4",
+        "clips": [
+          {
+            "id": "s03",
+            "start": 20.0,
+            "end": 30.0,
+            "at": 0.0,
+            "locked": true
+          },
+          {
+            "id": "s06",
+            "start": 50.0,
+            "end": 60.0,
+            "at": 10.0,
+            "locked": false
+          },
+          {
+            "id": "s05",
+            "start": 40.0,
+            "end": 50.0,
+            "at": 20.0,
+            "locked": true
+          }
+        ],
+        "cache_hits": 2,
+        "elapsed": 8.023,
+        "audit": {
+          "duration": 30.021333,
+          "streams": [
+            "h264",
+            "aac"
+          ],
+          "frames": [
+            "7a5738781fb276f8c38e6065192ebb599b4632c401857490946b1ff2e660a962",
+            "d0ea0086a5cc86deef71b75bfaecd257af99088a8070d26c6911550dd60a81cd",
+            "e7570fc901e64595953ec1f38a8b63e384030a4beb669ea801ef7fd73f89ad1b"
+          ],
+          "decoded": true,
+          "decoded_frames": 750,
+          "subtitle_count": 9,
+          "subtitles_in_bounds": true,
+          "subtitles_match_source": false,
+          "subtitle_times_match_asr": true,
+          "reviewed_cues": 5,
+          "duration_error": 0.021,
+          "render_seconds": 0.511,
+          "sha256": "618b4ae7d25eb3dac4c12e8d18f32bde790549c4ad121c09b75aad80fea994f6",
+          "locked_frames": 500,
+          "lock_violations": 0,
+          "changed_frames": 250,
+          "locked_recipes_equal": true,
+          "undo_matches_parent": true
+        },
+        "audio_offsets_ms": [
+          -469,
+          -51,
+          -461,
+          -243,
+          -473,
+          -103
+        ]
+      }
+    ]
+  },
+  "undo": [
+    {
+      "caller": "harness",
+      "tool": "undo_edit",
+      "args": {},
+      "result": {
+        "ok": true,
+        "summary": "undo_edit",
+        "value": [
+          {
+            "id": "s03",
+            "start": 20.0,
+            "end": 30.0,
+            "at": 0.0,
+            "locked": false
+          },
+          {
+            "id": "s01",
+            "start": 0.0,
+            "end": 10.0,
+            "at": 10.0,
+            "locked": false
+          },
+          {
+            "id": "s05",
+            "start": 40.0,
+            "end": 50.0,
+            "at": 20.0,
+            "locked": false
+          }
+        ]
+      }
+    }
+  ],
+  "restored_sha256": "5e8ce2baea1f2f6f306132f3dd51327de0ff36fb3822d09ec0c75b19d26dd720"
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "parent": null,
+  "clips": [
+    {
+      "id": "clip-0",
+      "source": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "start": 20000,
+      "end": 30000,
+      "position": 0,
+      "locked": false,
+      "subtitle": "这是实验结果展示基础模型达对15力,监督微调后下降,强化学习后回到13力。",
+      "reason": "模型选段 s03"
+    },
+    {
+      "id": "clip-1",
+      "source": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "start": 0,
+      "end": 10000,
+      "position": 10000,
+      "locked": false,
+      "subtitle": "先看操作过程,切换左侧告警,点击服务脱铺,沿著依赖关系检查调用链。",
+      "reason": "模型选段 s01"
+    },
+    {
+      "id": "clip-2",
+      "source": "3f60831af711e15da0fb3041075a88f9d96635b1e0b3901899a28ec7d9ea4fdc",
+      "start": 40000,
+      "end": 50000,
+      "position": 20000,
+      "locked": false,
+      "subtitle": "这是验证级的评测数据。四种策略各用了48次工具,比较命中情况和输入开销。",
+      "reason": "模型选段 s05"
+    }
+  ]
+}
